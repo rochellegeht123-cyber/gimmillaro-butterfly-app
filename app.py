@@ -11,7 +11,7 @@ import streamlit as st
 # ──────────────────────────────────────────────────────────────────────────────
 
 # Change ONLY if your endpoint changes
-ENDPOINT_URL = "https://askai.aiclub.world/83845c7c-6fc6-42c0-a3d4-b1918a688783"
+ENDPOINT_URL = "https://askai.aiclub.world/7c2f1bec-754a-4378-9278-7d53543b44a7"
 
 st.set_page_config(page_title="Butterfly Classifier (OIDC)", layout="centered")
 
